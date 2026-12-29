@@ -1,0 +1,9 @@
+{
+  "_note": "Paste each ClickBank affiliate link in 'affiliate', then run: python3 _build/build.py. While empty, the button goes to the vendor's own site and earns nothing. Rocket Languages needs separate approval at affiliate.rocketlanguages.com.",
+  "eggs-factory": {"affiliate": "", "vendor": "https://theeggsfactory.com/"},
+  "ryan-shed-plans": {"affiliate": "", "vendor": "https://www.myshedplans.com/"},
+  "teds-woodworking": {"affiliate": "", "vendor": "https://www.tedswoodworking.com/"},
+  "brain-training-for-dogs": {"affiliate": "", "vendor": "https://www.braintraining4dogs.com/"},
+  "pianoforall": {"affiliate": "", "vendor": "https://pianoforall.com/"},
+  "rocket-languages": {"affiliate": "", "vendor": "https://www.rocketlanguages.com/"}
+}
